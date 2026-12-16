@@ -1,0 +1,10 @@
+name: Google news
+version: 0.0.1
+schema: v1
+mcpServers:
+  - name: google news
+    command: uv
+    args:
+      - run
+      - /Users/ritikkumar/AI Projects/AILearning/mcp/news.py
+    env: {}

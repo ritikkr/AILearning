@@ -44,13 +44,16 @@ https://www.trychroma.com/?gad_source=1&gad_campaignid=23211005173&gbraid=0AAAAB
 
 
 
+## Project Description
+My project aims to leverage Large Language Models (LLMs) and vector databases to efficiently store and retrieve large amounts of text data. The goal is to enable fast and accurate search functionality within the constraints of limited context sizes.
+
 ## Python Project setup with virtual env
 
 1. create folder
 2. uv init
 3. uv venv
 4. .venv\Scripts\Activate
-5. create requirements.txt ( add depedencies)
+5. create requirements.txt ( add dependencies)
 6. uv add -r requirements.txt
 
 
@@ -60,3 +63,4 @@ https://reference.langchain.com/python/langchain_core/documents/
 Document loader converts the document data into langchain document structure
 
 ![alt text](image-12.png)
+
